@@ -283,10 +283,8 @@ h1,h2,h3,h4,.btn,.linkbtn,.brand b,.sect summary{word-spacing:.1em}
 
 </style>
 
-<!-- Base Camp reskin: Figtree webfont -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Base Camp reskin: IBM Plex Sans, served from this site -->
+<link rel="stylesheet" href="/fonts/ibm-plex-sans.css">
 </head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
@@ -1670,12 +1668,12 @@ document.addEventListener("click",e=>{
 })();
 </script>
 
-<!-- Base Camp reskin: remap design tokens (red->brand blue, Inter->Figtree), light + dark, synced to the host app theme via ?theme= (data-theme on <html>). -->
+<!-- Base Camp reskin: remap design tokens (red->brand blue, Inter->IBM Plex Sans), light + dark, synced to the host app theme via ?theme= (data-theme on <html>). -->
 <style id="basecamp-reskin">
-:root{color-scheme:light dark;--red-500:#3a72ad;--red-600:#2f649c;--red-700:#1c3459;--red-50:#e8eef5;--on-red:#ffffff;--ink-900:#1b2431;--ink-600:#4a5666;--ink-400:#7b8593;--line-200:#e2e0d6;--line-100:#edeae0;--cream-100:#f5f3ea;--surface-0:#ffffff;--surface-1:#f5f3ea;--ok:#2b6e4f;--ok-50:#e4f1ea;--warn:#7a4a12;--warn-50:#fbeedd;--font-display:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;}
-:root[data-theme="light"]{color-scheme:light;--red-500:#3a72ad;--red-600:#2f649c;--red-700:#1c3459;--red-50:#e8eef5;--on-red:#ffffff;--ink-900:#1b2431;--ink-600:#4a5666;--ink-400:#7b8593;--line-200:#e2e0d6;--line-100:#edeae0;--cream-100:#f5f3ea;--surface-0:#ffffff;--surface-1:#f5f3ea;--ok:#2b6e4f;--ok-50:#e4f1ea;--warn:#7a4a12;--warn-50:#fbeedd;--font-display:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--red-500:#639ad4;--red-600:#4e8cc8;--red-700:#3f79b0;--red-50:#1d3350;--on-red:#ffffff;--ink-900:#e9eff6;--ink-600:#9fb1c4;--ink-400:#7e90a4;--line-200:#28384b;--line-100:#1f2d3e;--cream-100:#0d1824;--surface-0:#16263a;--surface-1:#0d1824;--ok:#57c48d;--ok-50:#142a20;--warn:#e0a44e;--warn-50:#2f2512;--font-display:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;}}
-:root[data-theme="dark"]{color-scheme:dark;--red-500:#639ad4;--red-600:#4e8cc8;--red-700:#3f79b0;--red-50:#1d3350;--on-red:#ffffff;--ink-900:#e9eff6;--ink-600:#9fb1c4;--ink-400:#7e90a4;--line-200:#28384b;--line-100:#1f2d3e;--cream-100:#0d1824;--surface-0:#16263a;--surface-1:#0d1824;--ok:#57c48d;--ok-50:#142a20;--warn:#e0a44e;--warn-50:#2f2512;--font-display:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;}
+:root{color-scheme:light dark;--red-500:#3a72ad;--red-600:#2f649c;--red-700:#1c3459;--red-50:#e8eef5;--on-red:#ffffff;--ink-900:#1b2431;--ink-600:#4a5666;--ink-400:#7b8593;--line-200:#e2e0d6;--line-100:#edeae0;--cream-100:#f5f3ea;--surface-0:#ffffff;--surface-1:#f5f3ea;--ok:#2b6e4f;--ok-50:#e4f1ea;--warn:#7a4a12;--warn-50:#fbeedd;--font-display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;}
+:root[data-theme="light"]{color-scheme:light;--red-500:#3a72ad;--red-600:#2f649c;--red-700:#1c3459;--red-50:#e8eef5;--on-red:#ffffff;--ink-900:#1b2431;--ink-600:#4a5666;--ink-400:#7b8593;--line-200:#e2e0d6;--line-100:#edeae0;--cream-100:#f5f3ea;--surface-0:#ffffff;--surface-1:#f5f3ea;--ok:#2b6e4f;--ok-50:#e4f1ea;--warn:#7a4a12;--warn-50:#fbeedd;--font-display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--red-500:#639ad4;--red-600:#4e8cc8;--red-700:#3f79b0;--red-50:#1d3350;--on-red:#ffffff;--ink-900:#e9eff6;--ink-600:#9fb1c4;--ink-400:#7e90a4;--line-200:#28384b;--line-100:#1f2d3e;--cream-100:#0d1824;--surface-0:#16263a;--surface-1:#0d1824;--ok:#57c48d;--ok-50:#142a20;--warn:#e0a44e;--warn-50:#2f2512;--font-display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;}}
+:root[data-theme="dark"]{color-scheme:dark;--red-500:#639ad4;--red-600:#4e8cc8;--red-700:#3f79b0;--red-50:#1d3350;--on-red:#ffffff;--ink-900:#e9eff6;--ink-600:#9fb1c4;--ink-400:#7e90a4;--line-200:#28384b;--line-100:#1f2d3e;--cream-100:#0d1824;--surface-0:#16263a;--surface-1:#0d1824;--ok:#57c48d;--ok-50:#142a20;--warn:#e0a44e;--warn-50:#2f2512;--font-display:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--font-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;}
 </style>
 <script>(function(){try{var t=new URLSearchParams(location.search).get("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 </body>

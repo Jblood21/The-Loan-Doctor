@@ -70,7 +70,7 @@ const CSS = `
 :root{--bg:#f5f3ea;--ink:#1b2431;--muted:#4a5666;--brand:#2f649c;--brand-hover:#254473;--on-brand:#fff;--surface:#fff;--tint:#e8eef5;--border:#e2e0d6;--hero-a:rgba(245,243,234,.9);--hero-b:rgba(245,243,234,.7);--scene:url(/brand/basecamp-day.webp)}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1824;--ink:#e9eff6;--muted:#9fb1c4;--brand:#4e8cc8;--brand-hover:#639ad4;--surface:#16263a;--tint:#1d3350;--border:#28384b;--hero-a:rgba(8,14,26,.86);--hero-b:rgba(8,14,26,.62);--scene:url(/brand/basecamp-night.webp)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--brand)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
@@ -151,9 +151,9 @@ export function landingHtml(base, { signupsOpen = true } = {}) {
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/IBMPlexSans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/ibm-plex-sans.css">
 <script type="application/ld+json">${structuredData(base)}</script>
 <script>
 // Already signed in? Skip the brochure and go straight to the workspace.
