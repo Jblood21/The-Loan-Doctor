@@ -90,7 +90,7 @@ function Banner() {
               strokeWidth="1.2"
               strokeLinejoin="round"
             />
-            <text x={x} y={y + 21} textAnchor="middle" fontSize="21" fontWeight="800" fill={light ? '#5b3a0a' : '#fffaf0'} style={{ fontFamily: 'Figtree, system-ui, sans-serif' }}>
+            <text x={x} y={y + 21} textAnchor="middle" fontSize="21" fontWeight="700" fill={light ? '#5b3a0a' : '#fffaf0'} style={{ fontFamily: '"IBM Plex Sans", system-ui, sans-serif' }}>
               {ch}
             </text>
           </g>

@@ -77,8 +77,8 @@ export default {
         danger: 'var(--danger)',
       },
       fontFamily: {
-        sans: ['Figtree', 'system-ui', '-apple-system', 'sans-serif'],
-        display: ['Figtree', 'system-ui', 'sans-serif'],
+        sans: ['"IBM Plex Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         focus: '0 0 0 3px var(--ring-shadow)',

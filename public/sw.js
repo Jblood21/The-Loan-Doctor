@@ -3,9 +3,9 @@
 // always network-first, so an installed app shows the latest deployed version instead of
 // stale files. Only a tiny offline shell is stored, and only used when the network fails.
 // Bump CACHE when the shell changes so old copies are cleared.
-const CACHE = 'basecamp-offline-v1';
+const CACHE = 'basecamp-offline-v2';
 const OFFLINE_URL = '/offline.html';
-const SHELL = [OFFLINE_URL, '/brand/loan-base-camp.svg'];
+const SHELL = [OFFLINE_URL, '/brand/loan-base-camp.svg', '/fonts/ibm-plex-sans.css', '/fonts/IBMPlexSans-400.woff2', '/fonts/IBMPlexSans-600.woff2'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

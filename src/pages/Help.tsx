@@ -76,7 +76,7 @@ export default function Help() {
         )}
       </div>
 
-      <div className="mt-6 flex items-center justify-between gap-5 rounded-[14px] border border-[rgba(45,212,191,0.2)] bg-result-card p-[22px]">
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-5 gap-y-4 rounded-[14px] border border-[rgba(45,212,191,0.2)] bg-result-card p-[22px]">
         <div>
           <div className="text-[16px] font-semibold text-text-heading">Still need help?</div>
           <div className="mt-1 text-[13.5px] text-text-muted">
@@ -85,7 +85,7 @@ export default function Help() {
         </div>
         <Button
           variant="primary"
-          className="!h-11 whitespace-nowrap !px-[22px]"
+          className="!h-11 flex-shrink-0 whitespace-nowrap !px-[22px]"
           onClick={() => {
             window.location.href = 'mailto:support@loandr.app?subject=Basecamp%20Support';
           }}

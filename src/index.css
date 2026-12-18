@@ -209,7 +209,7 @@ body,
 body {
   background: var(--surface-sunken);
   color: var(--ink);
-  font-family: 'Figtree', system-ui, -apple-system, sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -259,7 +259,7 @@ input[type='number'] {
   background: transparent;
 }
 
-/* tabular figures for all numbers — one family (Figtree) with tabular nums */
+/* tabular figures for all numbers — one family (IBM Plex Sans) with tabular nums */
 .num {
   font-feature-settings: 'tnum' 1;
   font-variant-numeric: tabular-nums;
